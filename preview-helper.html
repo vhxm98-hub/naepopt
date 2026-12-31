@@ -16,6 +16,7 @@
   var f = document.getElementById('frame');
   if (q.get('w')) f.style.width = q.get('w') + 'px';
   if (q.get('h')) f.style.height = q.get('h') + 'px';
+  if (q.get('cb')) f.src = './index.html?cb=' + encodeURIComponent(q.get('cb'));
   var y = q.get('y'), sel = q.get('sel');
   f.addEventListener('load', function(){
     setTimeout(function(){
