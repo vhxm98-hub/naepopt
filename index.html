@@ -169,12 +169,12 @@
     display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
     border-top:1px solid var(--line);border-bottom:1px solid var(--line);
   }
-  .stat{padding:16px 10px 16px 14px;min-width:0}
+  .stat{padding:15px 8px 15px 11px;min-width:0}
   .stat:first-child{padding-left:0}
   .stat + .stat{border-left:1px solid var(--line-soft)}
   .stat strong{
-    display:block;font-family:var(--num);font-size:clamp(26px,6.4vw,38px);font-weight:600;
-    line-height:1.05;letter-spacing:.01em;color:var(--text);
+    display:block;font-family:var(--num);font-size:clamp(22px,6vw,38px);font-weight:600;
+    line-height:1.05;letter-spacing:.01em;color:var(--text);white-space:nowrap;
   }
   .stat strong small{font-size:.55em;color:var(--blue-2);margin-left:1px}
   .stat span{display:block;font-size:12px;line-height:1.45;color:var(--muted);margin-top:4px;word-break:keep-all}
@@ -528,9 +528,9 @@
 
   <div class="hero-stats" aria-label="대표 성과 요약">
     <div class="hero-stats-in">
-      <div class="stat"><strong>-28<small>kg</small></strong><span>3개월 체중 감량 사례</span></div>
-      <div class="stat"><strong>-13.6<small>%p</small></strong><span>12주 체지방률 변화 사례</span></div>
-      <div class="stat"><strong>매일</strong><span>식단·체중·운동 기록 피드백</span></div>
+      <div class="stat"><strong>-28<small>kg</small></strong><span>3개월 체중 감량</span></div>
+      <div class="stat"><strong>-13.6<small>%p</small></strong><span>12주 체지방률 감소</span></div>
+      <div class="stat"><strong>매일</strong><span>식단·운동 기록 피드백</span></div>
     </div>
   </div>
 </section>
